@@ -205,3 +205,10 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# 数据集目录（自动下载）
+data/
+
+# 模型权重文件（训练生成）
+*.pth
+*.pt
